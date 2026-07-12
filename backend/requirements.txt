@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+yfinance
+pandas
+numpy
+ta
+requests
+beautifulsoup4
+lxml
+feedparser
+plotly
